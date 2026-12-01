@@ -1,0 +1,40 @@
+{
+  "name": "yuridik-maslahat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "dev:web": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
+    "preview": "vite preview",
+    "db:migrate": "node scripts/migrate.mjs",
+    "telegram:setup": "node scripts/telegram-setup.mjs",
+    "telegram:poll": "node scripts/telegram-poll.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@netlify/functions": "^5.3.0",
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.2.19",
+    "lucide-react": "^1.84.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6"
+  }
+}
